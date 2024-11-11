@@ -84,8 +84,9 @@
 //       method: 'POST',
 //       headers: {
 //         'Content-Type': 'application/json',
-//         'Authorization': 'Bearer your-auth-token-here'
-//       },
+
+/* deleting for security */
+
 //       body: JSON.stringify(data)
 //     });
 
